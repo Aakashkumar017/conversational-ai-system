@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+
+# MLflow local tracking artifacts (regenerate via `python train.py`)
+data-pipeline/mlruns/
+data-pipeline/mlflow.db
+data-pipeline/data/processed/
+
+.DS_Store
+*.log

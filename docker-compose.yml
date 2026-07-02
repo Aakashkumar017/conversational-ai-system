@@ -1,0 +1,38 @@
+version: "3.9"
+
+services:
+  ml-service:
+    build:
+      context: ./ml-service
+    container_name: edxso-ml-service
+    ports:
+      - "8001:8001"
+    networks:
+      - edxso-net
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8001/health"]
+      interval: 15s
+      timeout: 5s
+      retries: 3
+      start_period: 15s
+    restart: unless-stopped
+
+  api-gateway:
+    build:
+      context: ./api-gateway
+    container_name: edxso-api-gateway
+    ports:
+      - "8000:8000"
+    environment:
+      - ML_SERVICE_URL=http://ml-service:8001
+      - ML_SERVICE_TIMEOUT_SECONDS=5.0
+    depends_on:
+      ml-service:
+        condition: service_healthy
+    networks:
+      - edxso-net
+    restart: unless-stopped
+
+networks:
+  edxso-net:
+    driver: bridge

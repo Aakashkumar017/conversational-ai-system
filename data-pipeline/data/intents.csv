@@ -1,0 +1,91 @@
+text,intent
+hi there,greeting
+hello,greeting
+hey how are you,greeting
+good morning,greeting
+good evening,greeting
+yo what's up,greeting
+hiya,greeting
+hello there friend,greeting
+hey Edxso bot,greeting
+greetings,greeting
+bye,goodbye
+goodbye,goodbye
+see you later,goodbye
+talk to you soon,goodbye
+catch you later,goodbye
+i'm leaving now,goodbye
+have a good day,goodbye
+farewell,goodbye
+gotta go bye,goodbye
+see ya,goodbye
+where is my order,order_status
+what's the status of my order,order_status
+has my package shipped yet,order_status
+track my order please,order_status
+when will my order arrive,order_status
+i want to check my delivery status,order_status
+my order hasn't arrived,order_status
+can you tell me the tracking number,order_status
+is my package on the way,order_status
+order tracking update please,order_status
+this product is broken,complaint
+i am very unhappy with the service,complaint
+i want to file a complaint,complaint
+your app keeps crashing,complaint
+the item i received is damaged,complaint
+i had a terrible experience,complaint
+this is unacceptable service,complaint
+i am extremely disappointed,complaint
+the quality is really bad,complaint
+i want to complain about the delay,complaint
+tell me about this product,product_info
+what are the features of this item,product_info
+can you describe the product specs,product_info
+does this product come in other colors,product_info
+what materials is this made of,product_info
+give me more details about this item,product_info
+how big is this product,product_info
+what's included in the box,product_info
+is this product available in small size,product_info
+show me product specifications,product_info
+how much does this cost,pricing
+what is the price of this item,pricing
+do you have any discounts,pricing
+is there a sale going on,pricing
+can i get a coupon code,pricing
+what's the total price with tax,pricing
+are there any ongoing offers,pricing
+how much is shipping,pricing
+what is your refund policy cost,pricing
+give me the pricing details,pricing
+i need help with my account,support_request
+can you help me reset my password,support_request
+i'm having trouble logging in,support_request
+i need technical support,support_request
+my payment failed can you help,support_request
+i can't access my account,support_request
+please help me fix this issue,support_request
+i need assistance with checkout,support_request
+something is wrong with my profile,support_request
+can a human agent help me,support_request
+thank you,thanks
+thanks a lot,thanks
+appreciate your help,thanks
+thank you so much,thanks
+that was helpful thanks,thanks
+thanks for the quick response,thanks
+much appreciated,thanks
+thanks for your assistance,thanks
+you're the best thank you,thanks
+cheers thanks,thanks
+asdkjaskjd,fallback
+random gibberish text,fallback
+i dont know what to say,fallback
+blah blah blah,fallback
+this makes no sense,fallback
+xyz123,fallback
+qwertyuiop,fallback
+nothing in particular,fallback
+just testing,fallback
+lorem ipsum dolor,fallback

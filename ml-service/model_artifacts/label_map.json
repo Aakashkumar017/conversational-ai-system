@@ -1,0 +1,1 @@
+{"label2id": {"complaint": 0, "fallback": 1, "goodbye": 2, "greeting": 3, "order_status": 4, "pricing": 5, "product_info": 6, "support_request": 7, "thanks": 8}, "id2label": {"0": "complaint", "1": "fallback", "2": "goodbye", "3": "greeting", "4": "order_status", "5": "pricing", "6": "product_info", "7": "support_request", "8": "thanks"}}
